@@ -1,0 +1,25 @@
+# Compiled executables
+*.exe
+*.out
+*.o
+*.obj
+
+# Build directories
+build/
+bin/
+debug/
+release/
+
+# IDE files
+.vscode/
+.idea/
+*.sln
+*.vcxproj*
+
+# Test folders created by the program
+test_files/
+organized_files/
+
+# Log files
+*.log
+organizer_log.txt
